@@ -1,0 +1,383 @@
+====================================================================================================
+          🏛️ CAMPUSPULSE: SMART CAMPUS RESOURCE OPTIMIZATION & SDG ANALYTICS PLATFORM
+====================================================================================================
+Capstone Project Title: CampusPulse: Analysis and Visualization of Waiting Time, Classroom Occupancy,
+                        and Lab Utilization Using R (SDG-4, 9, 12)
+Platform & Stack:       R 4.6.1 | R Shiny Framework | Plotly 2D/3D WebGL | Custom Glassmorphic CSS3
+Target SDGs:            SDG-4 (Quality Education)
+                        SDG-9 (Industry, Innovation & Infrastructure)
+                        SDG-12 (Responsible Consumption & Production)
+Document Purpose:       Single Unified Master Documentation containing Module Explanations,
+                        Tabular Columns, Complete Tech Stacks, Key Features, Uniqueness & Novelty,
+                        and Presentation Slide-Ready Text.
+====================================================================================================
+
+----------------------------------------------------------------------------------------------------
+TABLE OF CONTENTS
+----------------------------------------------------------------------------------------------------
+1. EXECUTIVE SUMMARY & SYSTEM OVERVIEW
+2. UNIQUENESS AND NOVELTY OF CAMPUSPULSE (WHY THIS PROJECT STANDS APART)
+3. IN-DEPTH MODULE BREAKDOWNS & 5-POINT PRESENTATION HIGHLIGHTS
+   - 3.1 Module 1: Student Service Waiting-Time Analysis & SLA Optimization
+   - 3.2 Module 2: Classroom Occupancy Analysis & Space Balancing
+   - 3.3 Module 3: Computer Laboratory Utilization & Carbon Energy Audit
+4. COMPREHENSIVE TABULAR COLUMNS
+   - Table 1: Module-Wise Technology Stack & Mathematical Formula Mapping
+   - Table 2: Feature Matrix, Data Schemas, KPIs & Visualizations
+   - Table 3: Novelty Comparison: CampusPulse vs. Traditional Campus Systems
+5. ARCHITECTURAL & INTERACTIVE SUB-SYSTEMS
+   - 5.1 Role-Based Multi-Persona Authentication Gateway
+   - 5.2 Real-Time Reservation Engine with Dynamic Countdown Auto-Expiry
+   - 5.3 Hardware vs. Software Granular Resource Discovery Matrix
+   - 5.4 UN SDG Environmental & Financial Loss Calculation Engine
+6. READY-TO-USE PRESENTATION SLIDE-BY-SLIDE CONTENT (PPT READY)
+7. ASSET MANIFEST & HIGH-RESOLUTION GRAPHICS FILE LOCATIONS
+
+====================================================================================================
+1. EXECUTIVE SUMMARY & SYSTEM OVERVIEW
+====================================================================================================
+Higher education institutions routinely struggle with three chronic operational bottlenecks:
+1. Long, unpredictable queues at administrative and student service counters.
+2. Inefficient classroom utilization, characterized by simultaneous overcrowding in certain 
+   lecture halls and ghost vacancy in adjacent wings.
+3. Heavy electrical energy and carbon waste stemming from idle computer laboratory workstations 
+   and empty rooms running climate control (HVAC).
+
+CampusPulse resolves these systemic challenges through a unified, predictive, data-driven 
+operational platform implemented in R Shiny. Rather than serving static charts, CampusPulse merges:
+- Advanced statistical queueing models (M/M/s stochastic equations).
+- Dynamic spatial thresholding algorithms (overcrowded, optimal, underutilized, vacant).
+- Hardware vs. software technical feature discovery (Wi-Fi 6, charger ports, dual-boot OS, IoT kits).
+- Interactive 3D WebGL data manifolds (Plotly 3D Bubbly Scatter & Topographic Mesh Surfaces).
+- Live reservation timers with automated countdown expiry and instant status reclamation.
+- Direct mathematical conversion of physical vacancy into kilowatt-hours, kilograms of CO2, 
+  financial currency loss (INR), and mature tree offset days.
+
+====================================================================================================
+2. UNIQUENESS AND NOVELTY OF CAMPUSPULSE (WHAT MAKES IT STAND APART)
+====================================================================================================
+Traditional campus management software consists of rigid ERP systems with tabular spreadsheets 
+and delayed monthly reports. CampusPulse introduces 7 groundbreaking innovations:
+
+1. DUAL-PURPOSE OPERATIONAL & ANALYTICAL ARCHITECTURE:
+   Most academic data projects only perform retrospective data visualization. CampusPulse operates 
+   as both a live operational management system (where students search, request priority desk tokens, 
+   and book rooms) and a real-time executive analytical dashboard.
+
+2. QUANTIFIED UN SUSTAINABLE DEVELOPMENT GOALS (SDG) TRANSLATION ENGINE:
+   Instead of abstract green claims, CampusPulse implements direct electrical physics formulas:
+   - 85 Watts per idle PC workstation + 1.8 kW per vacant room running HVAC.
+   - Converts idle time directly into wasted kWh, CO2 emissions (0.82 kg CO2 / kWh grid factor), 
+     financial cost in Indian Rupees (₹8.50 / kWh), and required mature tree offset days.
+   - Aligns operational efficiency with SDG-4, SDG-9, and SDG-12.
+
+3. HARDWARE VS. SOFTWARE GRANULAR FACILITY FILTERING:
+   Students and faculty do not just search for "a room"—they search for specific learning tools. 
+   CampusPulse categorizes spaces by hardware prototyping amenities (Arduino, Raspberry Pi, sensor kits) 
+   and software configurations (Wi-Fi 6 at 600 Mbps, dedicated charging ports, RTX GPUs, dual-boot OS).
+
+4. DYNAMIC TIME-BOUND BOOKING WITH AUTO-EXPIRY & ZERO-ORPHAN STATE MACHINE:
+   Reserved rooms or computer workstations run active countdown timers (e.g., 2-minute demonstration 
+   sessions or real-world class blocks). When the timer reaches 00:00, the R Shiny reactive state 
+   machine automatically revokes the allocation and returns the asset to "AVAILABLE" status without 
+   requiring manual administrative intervention.
+
+5. HIGH-DIMENSIONAL 3D INTERACTIVE BUBBLY & TOPOGRAPHIC VISUALIZATIONS:
+   Going beyond flat 2D bar charts, CampusPulse renders:
+   - 3D Bubbly Scatter plots where X = Arrival Time, Y = Wait Time, Z = Service Duration, and 
+     sphere bubble volumes represent real-time queue density.
+   - 3D Workload Topographic Surface Meshes that treat computer utilization across days and hours 
+     as an interactive topological elevation map.
+
+6. PROACTIVE COUNTER AVAILABILITY FLAGS & PRIORITY SLA ESCALATION:
+   Service desks explicitly signal operational states (Operational, Staff Break, System Maintenance, 
+   Document Archiving). When queues exceed standard benchmarks, students can submit priority assistance 
+   tickets that notify admins and escalate the queue to uphold the strict < 10-minute SLA.
+
+7. ENTERPRISE-GRADE GLASSMORPHIC PUFFIN AESTHETIC:
+   Built with a modern Deep Navy (#162354) and Crisp White Glassmorphism interface, featuring 
+   backdrop blur (blur(24px)), neon status indicators, large high-legibility typography, and 
+   interactive diagonal light-sweep glass buttons.
+
+====================================================================================================
+3. IN-DEPTH MODULE BREAKDOWNS & 5-POINT PRESENTATION HIGHLIGHTS
+====================================================================================================
+
+----------------------------------------------------------------------------------------------------
+3.1 MODULE 1: STUDENT SERVICE WAITING-TIME ANALYSIS & SLA OPTIMIZATION
+----------------------------------------------------------------------------------------------------
+• Overview:
+  Monitors administrative customer service counters (Admissions, Financial Aid, Examination Cell, 
+  Registrar, IT Support). Resolves service bottlenecks, measures staff efficiency, and enforces 
+  a university-wide < 10-minute maximum waiting time Service Level Agreement (SLA).
+
+• 5 Crisp Highlights (PowerPoint Ready):
+  1. END-TO-END QUEUE LIFECYCLE TRACKING:
+     Captures anonymized Student ID, Service Counter ID, Arrival Timestamp, Service Start Time, 
+     Service End Time, and Inquiry Category to measure true waiting times vs. handling times.
+  2. MEAN VS. MEDIAN STATISTICAL PROFILING:
+     Isolates extreme statistical outliers from normal distributions, exposes peak delay hours 
+     (10:00–12:00 and 14:00–16:00), and provides comparative counter-wise performance rankings.
+  3. REAL-TIME DESK AVAILABILITY & REASON FLAGGING:
+     Surfaces live operational desk states; when a counter is marked unavailable, intelligent 
+     diagnostic flags explain the root cause (Staff Lunch Break, Hardware Diagnostics, Offline).
+  4. PRIORITY ASSISTANCE TICKETING & SLA ESCALATION:
+     Enables students encountering full counters to submit urgent priority requests, which reorder 
+     the queue and alert supervisory staff to maintain the university's < 10-minute SLA.
+  5. 3D INTERACTIVE BUBBLY SCATTER DYNAMICS:
+     Plots Arrival Hour (X) vs. Wait Time (Y) vs. Service Duration (Z) in WebGL 3D space, with bubble 
+     diameters proportional to queue volume for instantaneous bottleneck identification.
+
+----------------------------------------------------------------------------------------------------
+3.2 MODULE 2: CLASSROOM OCCUPANCY ANALYSIS & SPACE BALANCING
+----------------------------------------------------------------------------------------------------
+• Overview:
+  Analyzes physical space consumption across classrooms, smart lecture theaters, and seminar halls. 
+  Eliminates the paradox of overcrowded classrooms occurring simultaneously with vacant lecture halls 
+  in adjacent wings through automated space rebalancing algorithms.
+
+• 5 Crisp Highlights (PowerPoint Ready):
+  1. REAL-TIME ATTENDANCE VS. CAPACITY RATIO:
+     Continuously computes the physical utilization quotient:
+     Occupancy Rate (%) = (Actual Attendance / Maximum Seating Capacity) * 100
+     across all campus academic zones and scheduled time blocks.
+  2. THRESHOLD-BASED 4-TIER CLASSIFICATION ENGINE:
+     Classifies room states dynamically using vectorized logic:
+     - Overcrowded:     > 95% Capacity (Critical safety & pedagogical hazard)
+     - Optimal:          60% to 95% Capacity (Efficient spatial utilization)
+     - Underutilized:   < 40% Capacity (Energy & space inefficiency)
+     - Vacant:           0% Attendance (Unused asset consuming standby power)
+  3. GRANULAR HARDWARE VS. SOFTWARE RESOURCE FILTERING:
+     Empowers faculty to locate spaces matching pedagogical needs—distinguishing Hardware facilities 
+     (microcontroller kits, breadboards) from Software rooms (600 Mbps Wi-Fi 6, charger outlets, OS).
+  4. DATA-DRIVEN ROOM REBALANCING RECOMMENDATIONS:
+     Automatically identifies underutilized rooms in real time and suggests reallocating overcrowded 
+     lecture sections into adjacent vacant auditoriums, avoiding costly structural expansions.
+  5. 3D GEOMETRIC OCCUPANCY SCATTER MANIFOLD:
+     Visualizes Room Capacity (X) vs. Actual Attendance (Y) vs. Utilization Percentage (Z) with 
+     instant tooltips detailing room location, current in-charge, and contact numbers.
+
+----------------------------------------------------------------------------------------------------
+3.3 MODULE 3: COMPUTER LABORATORY UTILIZATION & CARBON ENERGY AUDIT
+----------------------------------------------------------------------------------------------------
+• Overview:
+  Oversees computing laboratories (AI/ML, Data Science, IoT, Cloud Computing, Cyber Security). 
+  Combines workstation fleet utilization tracking with weekly contention heatmaps and an 
+  automated UN SDG-12 carbon emission and power wastage calculator.
+
+• 5 Crisp Highlights (PowerPoint Ready):
+  1. FLEET-WIDE WORKSTATION CONCURRENCY MONITORING:
+     Tracks total installed computers versus active user sessions across all computing labs, 
+     calculating precise workstation utilization percentages across morning, afternoon, and evening slots.
+  2. 2D WEEKLY CONTENTION MATRIX HEATMAP:
+     Generates an hourly cross-tabulated heatmap across weekdays, pinpointing critical contention 
+     spikes (11:00–15:00) and highlighting low-utilization slots for scheduled maintenance.
+  3. 3D TOPOGRAPHIC WORKLOAD SURFACE TOPOGRAPHY:
+     Renders computing workload as a continuous 3D mathematical mesh surface (elevation = machine load), 
+     providing laboratory managers with an intuitive gradient view of digital demand.
+  4. QUANTIFIED SDG-12 ENERGY & CARBON FOOTPRINT TRANSLATION:
+     Converts idle workstation counts (85 Watts standby) and empty climate-controlled rooms (1.8 kW HVAC) 
+     into wasted kilowatt-hours, carbon emissions (kg CO2), financial loss (INR), and tree offset days.
+  5. TIME-PERIOD LAB RESERVATION WITH COUNTDOWN AUTO-EXPIRY:
+     Allows authorized students and faculty to book lab slots; dynamic countdown timers manage session 
+     duration and automatically purge expired reservations back to AVAILABLE without human intervention.
+
+====================================================================================================
+4. COMPREHENSIVE TABULAR COLUMNS
+====================================================================================================
+
+----------------------------------------------------------------------------------------------------
+TABLE 1: MODULE-WISE TECHNOLOGY STACK & MATHEMATICAL FORMULA MAPPING
+----------------------------------------------------------------------------------------------------
++-------------------+----------------------------+-----------------------------+--------------------+
+| Module / Subsystem| Core Technologies & Libs   | Algorithms / Math Models    | Primary UI Output  |
++-------------------+----------------------------+-----------------------------+--------------------+
+| Core Platform     | R 4.6.1, RStudio IDE,      | Reactive Graph Scheduling,  | Glassmorphic Cards,|
+| & Architecture    | R Shiny, HTML5, CSS3, JS   | Session State Management    | Light-Sweep Buttons|
++-------------------+----------------------------+-----------------------------+--------------------+
+| Module 1:         | dplyr, lubridate,          | M/M/s Queueing Model,       | 2D Density Plots,  |
+| Waiting Time      | plotly, scales             | Mean & Median Delays,       | 3D Bubbly Scatter, |
+|                   |                            | Arrival Lambda, Service Mu  | Priority Tickets   |
++-------------------+----------------------------+-----------------------------+--------------------+
+| Module 2:         | dplyr, tidyr,              | Occupancy % Ratio,          | Threshold Badges,  |
+| Classroom         | case_when(),               | Spatial Balancing Logic,    | 3D Attendance Cube,|
+| Occupancy         | plotly                     | Hardware/Software Matrix    | Facility Filter Hub|
++-------------------+----------------------------+-----------------------------+--------------------+
+| Module 3:         | plotly (WebGL surface),    | Workstation Usage %,        | 2D Weekly Heatmap, |
+| Lab Utilization   | tidyr, matrix,             | Contention Matrix,          | 3D Topo Surface,   |
+|                   | dplyr                      | Peak Load Heuristics        | Lab Fleet Cards    |
++-------------------+----------------------------+-----------------------------+--------------------+
+| Dynamic Booking   | reactiveVal, JS Timers,    | Timestamp Delta Arithmetic, | Circular Countdown |
+| & Expiry Hub      | shinyWidgets, base R       | Auto-Expiry State Machine   | Rings (00:21), Tag |
+|                   |                            | (Occupied -> Available)     | Reclaim Badges     |
++-------------------+----------------------------+-----------------------------+--------------------+
+| UN SDG Impact     | Environmental Physics,     | Energy Loss E = P * t,      | Metric Halo Cards, |
+| Engine            | GHG Emission Equations,    | 0.82 kg CO2 / kWh,          | Tree Offset Days,  |
+|                   | Mathematical Modeling      | ₹8.50 / kWh Financial Loss  | INR Wastage Gauge  |
++-------------------+----------------------------+-----------------------------+--------------------+
+
+----------------------------------------------------------------------------------------------------
+TABLE 2: FEATURE MATRIX, DATA SCHEMAS, KPIS & VISUALIZATIONS
+----------------------------------------------------------------------------------------------------
++----------------------+--------------------------+---------------------------+---------------------+
+| Dimension            | Module 1: Waiting Time   | Module 2: Classroom       | Module 3: Lab Fleet |
++----------------------+--------------------------+---------------------------+---------------------+
+| Input Data Schema    | • Student ID (Anonymized)| • Classroom ID            | • Lab ID            |
+|                      | • Service Counter ID     | • Maximum Room Capacity   | • Total PCs Present |
+|                      | • Arrival Timestamp      | • Enrolled Student Count  | • Active PCs in Use |
+|                      | • Service Start Time     | • Actual Attendance Count | • Scheduled Hours   |
+|                      | • Service End Time       | • Date & Time Slot        | • Actual Usage Hours|
+|                      | • Inquiry Category       | • Facility Type / Wing    | • Date & Time Slot  |
++----------------------+--------------------------+---------------------------+---------------------+
+| Calculated KPIs      | • Average Waiting Time   | • Occupancy Percentage    | • Fleet Usage %     |
+|                      | • Longest Waiting Time   | • Average Attendance      | • Peak Usage Slot   |
+|                      | • Mean Service Duration  | • Overcrowded Room Count  | • Idle PC Inventory |
+|                      | • Peak Hour Delay Ratio  | • Underutilized Room Count| • Contention Factor |
+|                      | • Counter Efficiency Rate| • Space Rebalance Targets | • Standby Power (kW)|
++----------------------+--------------------------+---------------------------+---------------------+
+| Visual Graphics      | • 2D Distribution Bars   | • 2D Attendance Bar Charts| • 2D Weekly Heatmap |
+|                      | • Counter Delay Plots    | • Occupancy Donut Gauges  | • Stacked Fleet Bars|
+|                      | • 3D Bubbly Queue Scatter| • 3D Space Geometry Scatter| • 3D Topo Mesh Surf |
++----------------------+--------------------------+---------------------------+---------------------+
+| Interactive Controls | • Counter Status Badges  | • Hardware/Software Filter| • Time-Bound Booking|
+|                      | • Urgent Assistance Flag | • Seating Capacity Slider | • Countdown Ring    |
+|                      | • Reason Tag Selector    | • Booking Modal with Specs| • Refresh Recalculate|
++----------------------+--------------------------+---------------------------+---------------------+
+
+----------------------------------------------------------------------------------------------------
+TABLE 3: NOVELTY COMPARISON: CAMPUSPULSE VS. TRADITIONAL CAMPUS SYSTEMS
+----------------------------------------------------------------------------------------------------
++-----------------------------+---------------------------+-----------------------------------------+
+| Capability / Feature        | Traditional Campus ERP    | CampusPulse Intelligent Platform        |
++-----------------------------+---------------------------+-----------------------------------------+
+| Data Processing Paradigm    | Batch offline reporting   | Real-time dynamic reactive calculations |
+| Visualization Depth         | Static, flat 2D charts    | Interactive 3D WebGL Bubbly & Meshes    |
+| Space Utilization Strategy  | Static timetable displays | Predictive Space Balancing & Rerouting  |
+| Facility Amenity Discovery  | Generic room labels only  | Hardware kits, Wi-Fi 6, Charging Ports  |
+| Reservation Lifecycle       | Manual check-in / check-out| Dynamic countdown timer with auto-expiry|
+| Service Counter Management  | First-come, first-served  | Reason flags + SLA priority ticketing   |
+| Sustainability Translation  | None (Ignored)            | Quantified kWh, CO2, INR & Tree Offsets |
+| Visual UI Experience        | Generic enterprise forms  | Crisp White Glassmorphism + Puffin Navy |
++-----------------------------+---------------------------+-----------------------------------------+
+
+====================================================================================================
+5. ARCHITECTURAL & INTERACTIVE SUB-SYSTEMS
+====================================================================================================
+
+5.1 ROLE-BASED MULTI-PERSONA AUTHENTICATION GATEWAY:
+- Personas: Student, Faculty Member, Lab/Admin In-Charge.
+- Provides isolated privileges:
+  * Students: Reserve spaces, submit priority tickets, view amenity specifications.
+  * Faculty: Rebalance classes, book seminar halls, inspect lab capacity.
+  * In-Charges: Override counter reason flags, view building telemetry, monitor energy losses.
+- Includes 1-Click Evaluation Login personas for rapid demonstration.
+
+5.2 REAL-TIME RESERVATION ENGINE WITH COUNTDOWN AUTO-EXPIRY:
+- Solves the problem of "orphaned bookings" where rooms remain booked on paper but empty in reality.
+- When an asset is reserved, an active session timer is initialized.
+- Real-time countdowns (e.g., 00:21) render dynamically on the reservation card.
+- Upon expiration, the reactiveVal engine instantly revokes the reservation and resets the asset's 
+  status tag back to AVAILABLE.
+
+5.3 HARDWARE VS. SOFTWARE GRANULAR RESOURCE DISCOVERY:
+- Hardware Category: IoT & Embedded Systems Labs, Microcontroller Workstations, Sensor Benches, 
+  in-charge direct contact cards.
+- Software Category: High-Speed Wi-Fi 6 (600 Mbps), dedicated laptop charging ports, dual-boot 
+  Ubuntu/Windows workstations, and CUDA-enabled GPU clusters.
+
+5.4 UN SUSTAINABLE DEVELOPMENT GOALS (SDG) MATHEMATICAL FORMULATION:
+- SDG-4 (Quality Education):
+  Ensures student access to optimal facilities, preventing overcrowded rooms (>95%) and eliminating 
+  wasted student hours spent waiting at service desks.
+- SDG-9 (Industry, Innovation & Infrastructure):
+  Upgrades institutional campus infrastructure into an intelligent, sensor-ready smart environment.
+- SDG-12 (Responsible Consumption & Production):
+  Quantifies electrical and carbon losses:
+  * Power Waste:
+    P_total (kW) = (N_idle_PCs * 0.085 kW) + (N_vacant_rooms * 1.8 kW)
+  * Energy Loss:
+    Energy (kWh) = P_total * Operational_Hours
+  * Carbon Footprint:
+    CO2_Emissions (kg CO2) = Energy (kWh) * 0.82 kg CO2/kWh
+  * Financial Loss:
+    Cost (INR) = Energy (kWh) * ₹8.50
+  * Environmental Remedy:
+    Mature Tree Offset Days = CO2_Emissions / (21.77 kg CO2 / 365 days)
+
+====================================================================================================
+6. READY-TO-USE PRESENTATION SLIDE-BY-SLIDE CONTENT (PPT READY)
+====================================================================================================
+
+SLIDE 1: TITLE & EXECUTIVE OVERVIEW
+- Title: CampusPulse — Smart Campus Resource Optimization & SDG Analytics
+- Subtitle: Data-Driven Optimization of Waiting Time, Classroom Occupancy & Computer Labs Using R
+- Target UN SDGs: SDG-4 (Education), SDG-9 (Infrastructure), SDG-12 (Responsible Consumption)
+- Presenters: Capstone Research Team
+
+SLIDE 2: END-TO-END SYSTEM ARCHITECTURE
+- Central Gateway: Role-based authentication (Student, Faculty, Lab In-Charge).
+- Core Analytics Engine: Synchronized pipeline for Waiting Time, Classroom Density, and Lab Fleets.
+- Interactive Operations: Real-time facility reservation portal with dynamic countdown auto-expiry.
+- Environmental Core: Mathematical translation of physical vacancies into energy & carbon waste.
+
+SLIDE 3: MODULE 1 — STUDENT SERVICE WAITING-TIME ANALYSIS
+- End-to-End Tracking: Arrival timestamps, counter assignments, and service duration logs.
+- Mean vs. Median Analysis: Isolates peak delay windows (10:00–12:00, 14:00–16:00) and anomalies.
+- Real-Time Desk Flags: Signals live operational status and failure root causes (Maintenance, Breaks).
+- Priority Escalation: Allows students to flag urgent needs to maintain the < 10-minute SLA benchmark.
+- 3D Interactive Bubbly Dynamics: Plots Arrival Time x Wait Time x Duration with density-scaled bubbles.
+
+SLIDE 4: MODULE 2 — CLASSROOM OCCUPANCY & SPATIAL BALANCING
+- Attendance vs. Capacity Ratio: Live calculation of physical room utilization percentages.
+- 4-Tier Classification: Overcrowded (>95%), Optimal (60-95%), Underutilized (<40%), Vacant.
+- Amenity Spec Discovery: Dedicated filters for Hardware IoT setups vs. Software Wi-Fi 6 & Power Outlets.
+- Proactive Space Balancing: Re-routes overcrowded sections into vacant lecture halls dynamically.
+- 3D Spatial Geometry Scatter: High-dimensional visual manifold displaying room utilization and safety.
+
+SLIDE 5: MODULE 3 — COMPUTER LAB UTILIZATION & ENERGY OPTIMIZATION
+- Fleet Workstation Telemetry: Audits total available computers vs. active sessions in real time.
+- 2D Contention Heatmap Matrix: Pinpoints high-contention spikes and low-demand maintenance slots.
+- 3D Workload Topography Mesh: Continuous 3D mathematical mesh surface illustrating computer usage.
+- Quantified SDG-12 Audit: Converts idle PCs (85W) & HVAC (1.8kW) into wasted kWh, CO2, and INR.
+- Auto-Expiry Lab Reservations: Time-bound booking with automated status reclamation back to AVAILABLE.
+
+SLIDE 6: FULL TECHNOLOGY STACK & ARCHITECTURAL ECOSYSTEM
+- Core Layer: R 4.6.1, RStudio IDE, R Shiny Framework, HTML5, Glassmorphic CSS3.
+- Data & Math: dplyr, tidyr, lubridate, M/M/s Queueing Model, case_when() spatial classification.
+- Interactive Graphics: Plotly 2D matrix heatmaps, 3D bubbly scatter plots, 3D mesh surface topographies.
+- Automation: Reactive values (reactiveVal), countdown timer state machine, automated resource recycling.
+
+SLIDE 7: PROJECT UNIQUENESS & NOVELTY
+- Dual Operational & Analytical Capability: Live student-facing booking + executive analytics in one tool.
+- Quantified SDG Environmental Metrics: Directly models electrical physics to calculate CO2 footprint.
+- Hardware vs. Software Filtering: Differentiates physical equipment needs from digital network specs.
+- Zero-Orphan Auto-Expiry System: Eliminates ghost reservations without manual staff intervention.
+- Modern Puffin Corporate Glassmorphism: High-contrast, elegant Navy and White glass design.
+
+====================================================================================================
+7. ASSET MANIFEST & HIGH-RESOLUTION GRAPHICS FILE LOCATIONS
+====================================================================================================
+All generated high-resolution 16:9 presentation slide graphics and architecture diagrams are 
+permanently saved and directly accessible via the absolute paths below:
+
+1. FULL PROJECT ARCHITECTURE DIAGRAM:
+   C:\Users\RAKSHITH.R.R\.gemini\antigravity\brain\ac38e2b5-5338-40b6-a76c-849e0459ac35\campuspulse_architecture_diagram_1795062929331.jpg
+
+2. MODULE 1 TECH STACK INFOGRAPHIC SLIDE:
+   C:\Users\RAKSHITH.R.R\.gemini\antigravity\brain\ac38e2b5-5338-40b6-a76c-849e0459ac35\campuspulse_module1_tech_stack_slide_v3_1795063574280.jpg
+
+3. MODULE 2 TECH STACK INFOGRAPHIC SLIDE:
+   C:\Users\RAKSHITH.R.R\.gemini\antigravity\brain\ac38e2b5-5338-40b6-a76c-849e0459ac35\module2_tech_stack_infographic_1795063533988.jpg
+
+4. MODULE 3 TECH STACK INFOGRAPHIC SLIDE:
+   C:\Users\RAKSHITH.R.R\.gemini\antigravity\brain\ac38e2b5-5338-40b6-a76c-849e0459ac35\campuspulse_module3_tech_stack_1795063548086.jpg
+
+5. FULL ECOSYSTEM TECH STACK INFOGRAPHIC:
+   C:\Users\RAKSHITH.R.R\.gemini\antigravity\brain\ac38e2b5-5338-40b6-a76c-849e0459ac35\campuspulse_tech_stack_infographic_1795062958992.jpg
+
+6. MODULAR TECH GRID SHOWCASE:
+   C:\Users\RAKSHITH.R.R\.gemini\antigravity\brain\ac38e2b5-5338-40b6-a76c-849e0459ac35\campuspulse_tech_stack_showcase_1795062935579.jpg
+
+====================================================================================================
+                        END OF CAMPUSPULSE MASTER DOCUMENTATION FILE
+====================================================================================================

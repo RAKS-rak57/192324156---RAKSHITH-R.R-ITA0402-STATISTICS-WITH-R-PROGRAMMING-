@@ -1,0 +1,301 @@
+"product_id","product_name","category","list_price","supplier_id","reorder_level"
+"P0001","Item P0001","Personal Care",1752.71,"SUP04",12
+"P0002","Item P0002","Beverages",1400.2,"SUP01",40
+"P0003","Item P0003","Electronics",367.55,"SUP05",40
+"P0004","Item P0004","Personal Care",728.59,"SUP08",11
+"P0005","Item P0005","Beverages",1397.32,"SUP02",26
+"P0006","Item P0006","Electronics",82.33,"SUP10",28
+"P0007","Item P0007","Stationery",1176.25,"SUP06",12
+"P0008","Item P0008","Grocery",2155.31,"SUP04",37
+"P0009","Item P0009","Grocery",646.2,"SUP15",14
+"P0010","Item P0010","Stationery",1460.4,"SUP05",38
+"P0011","Item P0011","Beverages",NA,"SUP05",22
+"P0012","Item P0012","Personal Care",NA,"SUP06",23
+"P0013","Item P0013","Household",NA,"SUP11",19
+"P0014","Item P0014","Electronics",NA,"SUP10",8
+"P0015","Item P0015","Stationery",NA,"SUP13",5
+"P0016","Item P0016","Grocery",904.89,"SUP05",17
+"P0017","Item P0017","Electronics",1372.11,"SUP04",27
+"P0018","Item P0018","Stationery",22.97,"SUP10",14
+"P0019","Item P0019","Beverages",808.2,"SUP12",30
+"P0020","Item P0020","Household",62.88,"SUP01",40
+"P0021","Item P0021","Household",867.06,"SUP14",32
+"P0022","Item P0022","Personal Care",871.73,"SUP07",21
+"P0023","Item P0023","Grocery",596.76,"SUP13",40
+"P0024","Item P0024","Electronics",172.19,"SUP15",25
+"P0025","Item P0025","Household",1042.69,"SUP03",27
+"P0026","Item P0026","Stationery",480.07,"SUP08",17
+"P0027","Item P0027","Grocery",1038.47,"SUP14",35
+"P0028","Item P0028","Beverages",367.4,"SUP01",37
+"P0029","Item P0029","Beverages",33.48,"SUP02",5
+"P0030","Item P0030","Personal Care",1512.31,"SUP11",7
+"P0031","Item P0031","Electronics",2279.31,"SUP12",8
+"P0032","Item P0032","Stationery",454.9,"SUP06",19
+"P0033","Item P0033","Stationery",1833.34,"SUP13",35
+"P0034","Item P0034","Household",60.07,"SUP11",30
+"P0035","Item P0035","Electronics",1473.57,"SUP15",18
+"P0036","Item P0036","Personal Care",1076.03,"SUP15",5
+"P0037","Item P0037","Personal Care",542.02,"SUP14",9
+"P0038","Item P0038","Personal Care",1203.46,"SUP09",28
+"P0039","Item P0039","Beverages",1891.96,"SUP02",5
+"P0040","Item P0040","Beverages",1128.14,"SUP05",11
+"P0041","Item P0041","Personal Care",940.58,"SUP01",34
+"P0042","Item P0042","Household",2189.45,"SUP13",40
+"P0043","Item P0043","Personal Care",1097.8,"SUP02",16
+"P0044","Item P0044","Stationery",1111.54,"SUP07",39
+"P0045","Item P0045","Personal Care",223.25,"SUP06",11
+"P0046","Item P0046","Beverages",105.86,"SUP07",15
+"P0047","Item P0047","Grocery",2323.06,"SUP14",36
+"P0048","Item P0048","Grocery",750.52,"SUP03",11
+"P0049","Item P0049","Stationery",1307.68,"SUP11",40
+"P0050","Item P0050","Electronics",606.26,"SUP04",20
+"P0051","Item P0051","Electronics",2430.09,"SUP12",39
+"P0052","Item P0052","Beverages",1588.63,"SUP05",22
+"P0053","Item P0053","Beverages",2396.51,"SUP10",22
+"P0054","Item P0054","Beverages",2218.16,"SUP09",23
+"P0055","Item P0055","Stationery",1317.5,"SUP06",19
+"P0056","Item P0056","Grocery",1795.47,"SUP04",38
+"P0057","Item P0057","Grocery",1856.79,"SUP09",21
+"P0058","Item P0058","Stationery",133.82,"SUP04",38
+"P0059","Item P0059","Grocery",2395.33,"SUP06",31
+"P0060","Item P0060","Household",518.82,"SUP15",13
+"P0061","Item P0061","Beverages",760.07,"SUP12",10
+"P0062","Item P0062","Stationery",2241.02,"SUP13",22
+"P0063","Item P0063","Personal Care",1423.87,"SUP01",20
+"P0064","Item P0064","Household",1149.66,"SUP04",36
+"P0065","Item P0065","Stationery",1010.68,"SUP06",11
+"P0066","Item P0066","Grocery",225.85,"SUP12",17
+"P0067","Item P0067","Household",1583.27,"SUP05",26
+"P0068","Item P0068","Electronics",1173.44,"SUP05",35
+"P0069","Item P0069","Beverages",1439.5,"SUP02",13
+"P0070","Item P0070","Personal Care",1662.33,"SUP02",20
+"P0071","Item P0071","Beverages",2197.21,"SUP15",13
+"P0072","Item P0072","Beverages",959.76,"SUP03",29
+"P0073","Item P0073","Grocery",1814.46,"SUP14",29
+"P0074","Item P0074","Household",2147.49,"SUP08",9
+"P0075","Item P0075","Household",481.91,"SUP06",8
+"P0076","Item P0076","Stationery",1589.09,"SUP15",29
+"P0077","Item P0077","Stationery",1800.93,"SUP03",21
+"P0078","Item P0078","Grocery",1363.68,"SUP01",27
+"P0079","Item P0079","Grocery",527.69,"SUP07",15
+"P0080","Item P0080","Household",2251.97,"SUP04",21
+"P0081","Item P0081","Stationery",326.49,"SUP12",22
+"P0082","Item P0082","Stationery",2379.84,"SUP05",37
+"P0083","Item P0083","Household",1958.65,"SUP09",5
+"P0084","Item P0084","Personal Care",2406.1,"SUP08",26
+"P0085","Item P0085","Electronics",303.34,"SUP13",36
+"P0086","Item P0086","Beverages",2444.33,"SUP14",35
+"P0087","Item P0087","Personal Care",1558.76,"SUP05",36
+"P0088","Item P0088","Beverages",2320.02,"SUP13",37
+"P0089","Item P0089","Grocery",521.55,"SUP03",30
+"P0090","Item P0090","Household",554.51,"SUP04",14
+"P0091","Item P0091","Grocery",2306.37,"SUP11",20
+"P0092","Item P0092","Grocery",1810.85,"SUP07",40
+"P0093","Item P0093","Electronics",1909.02,"SUP10",8
+"P0094","Item P0094","Beverages",727.49,"SUP02",12
+"P0095","Item P0095","Beverages",872.27,"SUP02",19
+"P0096","Item P0096","Personal Care",866.66,"SUP15",22
+"P0097","Item P0097","Beverages",1974.14,"SUP09",22
+"P0098","Item P0098","Grocery",923.96,"SUP10",27
+"P0099","Item P0099","Beverages",1669.5,"SUP13",26
+"P0100","Item P0100","Grocery",944.57,"SUP02",19
+"P0101","Item P0101","Electronics",320.13,"SUP08",14
+"P0102","Item P0102","Beverages",2080.5,"SUP09",14
+"P0103","Item P0103","Stationery",1057.43,"SUP13",35
+"P0104","Item P0104","Personal Care",223.44,"SUP06",36
+"P0105","Item P0105","Grocery",456.55,"SUP14",22
+"P0106","Item P0106","Electronics",468.78,"SUP01",8
+"P0107","Item P0107","Grocery",1690.1,"SUP08",34
+"P0108","Item P0108","Beverages",1525.35,"SUP06",17
+"P0109","Item P0109","Electronics",663.63,"SUP03",24
+"P0110","Item P0110","Grocery",1484.1,"SUP14",11
+"P0111","Item P0111","Beverages",1033.06,"SUP05",16
+"P0112","Item P0112","Personal Care",2168.74,"SUP09",23
+"P0113","Item P0113","Stationery",288.24,"SUP15",28
+"P0114","Item P0114","Stationery",818.29,"SUP07",21
+"P0115","Item P0115","Beverages",437.35,"SUP11",36
+"P0116","Item P0116","Personal Care",147.92,"SUP14",15
+"P0117","Item P0117","Beverages",1392.14,"SUP10",32
+"P0118","Item P0118","Electronics",371.96,"SUP14",35
+"P0119","Item P0119","Grocery",414.03,"SUP07",35
+"P0120","Item P0120","Beverages",1951.45,"SUP15",25
+"P0121","Item P0121","Grocery",1120.5,"SUP04",25
+"P0122","Item P0122","Beverages",346.18,"SUP02",11
+"P0123","Item P0123","Electronics",1424.78,"SUP01",27
+"P0124","Item P0124","Personal Care",1939.23,"SUP01",11
+"P0125","Item P0125","Beverages",1064.61,"SUP02",29
+"P0126","Item P0126","Grocery",170.86,"SUP08",10
+"P0127","Item P0127","Stationery",975.91,"SUP11",7
+"P0128","Item P0128","Grocery",1166.76,"SUP13",35
+"P0129","Item P0129","Stationery",122.73,"SUP03",17
+"P0130","Item P0130","Personal Care",1038.6,"SUP03",40
+"P0131","Item P0131","Beverages",993.48,"SUP01",39
+"P0132","Item P0132","Personal Care",1613.05,"SUP14",18
+"P0133","Item P0133","Household",109.12,"SUP13",24
+"P0134","Item P0134","Beverages",250.75,"SUP13",23
+"P0135","Item P0135","Household",2191.22,"SUP01",28
+"P0136","Item P0136","Household",30.41,"SUP04",30
+"P0137","Item P0137","Electronics",411.48,"SUP14",26
+"P0138","Item P0138","Personal Care",1280.43,"SUP11",15
+"P0139","Item P0139","Grocery",1406.1,"SUP02",35
+"P0140","Item P0140","Beverages",854.37,"SUP10",6
+"P0141","Item P0141","Beverages",1751.77,"SUP06",6
+"P0142","Item P0142","Electronics",726.13,"SUP03",26
+"P0143","Item P0143","Household",1265.38,"SUP13",19
+"P0144","Item P0144","Grocery",1610.98,"SUP14",13
+"P0145","Item P0145","Grocery",2279.31,"SUP05",12
+"P0146","Item P0146","Household",205.3,"SUP07",15
+"P0147","Item P0147","Stationery",512.25,"SUP04",7
+"P0148","Item P0148","Beverages",1601.8,"SUP03",24
+"P0149","Item P0149","Beverages",1684.73,"SUP04",7
+"P0150","Item P0150","Stationery",158.97,"SUP08",6
+"P0151","Item P0151","Electronics",427.33,"SUP13",5
+"P0152","Item P0152","Personal Care",140.31,"SUP14",18
+"P0153","Item P0153","Personal Care",2458.3,"SUP07",16
+"P0154","Item P0154","Household",1347.96,"SUP10",31
+"P0155","Item P0155","Electronics",1890.36,"SUP15",31
+"P0156","Item P0156","Stationery",1852.6,"SUP15",20
+"P0157","Item P0157","Beverages",926.84,"SUP11",14
+"P0158","Item P0158","Personal Care",1748.89,"SUP12",22
+"P0159","Item P0159","Stationery",1963.88,"SUP05",7
+"P0160","Item P0160","Household",86.7,"SUP04",33
+"P0161","Item P0161","Beverages",327.34,"SUP10",5
+"P0162","Item P0162","Personal Care",1273.37,"SUP11",23
+"P0163","Item P0163","Personal Care",2337.16,"SUP13",13
+"P0164","Item P0164","Household",299.78,"SUP04",5
+"P0165","Item P0165","Personal Care",327.38,"SUP11",23
+"P0166","Item P0166","Stationery",958.84,"SUP04",28
+"P0167","Item P0167","Electronics",168.2,"SUP05",26
+"P0168","Item P0168","Stationery",1131.99,"SUP02",30
+"P0169","Item P0169","Household",1205.37,"SUP01",33
+"P0170","Item P0170","Beverages",264.39,"SUP10",21
+"P0171","Item P0171","Beverages",2009.24,"SUP14",23
+"P0172","Item P0172","Stationery",1822.37,"SUP11",6
+"P0173","Item P0173","Electronics",1249.02,"SUP04",30
+"P0174","Item P0174","Stationery",1964.33,"SUP08",33
+"P0175","Item P0175","Electronics",574.36,"SUP13",20
+"P0176","Item P0176","Beverages",1435.79,"SUP03",35
+"P0177","Item P0177","Grocery",2202.8,"SUP04",11
+"P0178","Item P0178","Personal Care",2351.49,"SUP01",30
+"P0179","Item P0179","Stationery",2480.46,"SUP12",14
+"P0180","Item P0180","Grocery",1321.72,"SUP06",33
+"P0181","Item P0181","Personal Care",82.21,"SUP13",16
+"P0182","Item P0182","Grocery",691.62,"SUP05",24
+"P0183","Item P0183","Stationery",2325.67,"SUP12",12
+"P0184","Item P0184","Electronics",1581.68,"SUP05",15
+"P0185","Item P0185","Stationery",807.24,"SUP15",9
+"P0186","Item P0186","Electronics",670.21,"SUP12",30
+"P0187","Item P0187","Beverages",2095.13,"SUP15",38
+"P0188","Item P0188","Electronics",374.84,"SUP07",33
+"P0189","Item P0189","Personal Care",104.44,"SUP06",30
+"P0190","Item P0190","Beverages",1039.83,"SUP14",8
+"P0191","Item P0191","Beverages",1005.05,"SUP13",25
+"P0192","Item P0192","Household",267.88,"SUP01",13
+"P0193","Item P0193","Electronics",438.67,"SUP06",35
+"P0194","Item P0194","Beverages",2287.49,"SUP06",39
+"P0195","Item P0195","Personal Care",793.67,"SUP11",38
+"P0196","Item P0196","Electronics",774.84,"SUP05",15
+"P0197","Item P0197","Stationery",368.87,"SUP10",5
+"P0198","Item P0198","Grocery",1388.03,"SUP01",23
+"P0199","Item P0199","Stationery",1617.36,"SUP07",28
+"P0200","Item P0200","Household",499.5,"SUP06",31
+"P0201","Item P0201","Stationery",2222.38,"SUP03",5
+"P0202","Item P0202","Stationery",1583.42,"SUP08",37
+"P0203","Item P0203","Electronics",790.56,"SUP14",13
+"P0204","Item P0204","Electronics",2408.77,"SUP07",16
+"P0205","Item P0205","Electronics",1036.57,"SUP06",40
+"P0206","Item P0206","Stationery",1875.36,"SUP12",13
+"P0207","Item P0207","Electronics",350.2,"SUP10",34
+"P0208","Item P0208","Personal Care",2423.92,"SUP06",22
+"P0209","Item P0209","Grocery",2104.03,"SUP15",37
+"P0210","Item P0210","Grocery",1445.14,"SUP05",36
+"P0211","Item P0211","Beverages",1787.95,"SUP04",24
+"P0212","Item P0212","Stationery",385.85,"SUP15",30
+"P0213","Item P0213","Stationery",166.01,"SUP08",33
+"P0214","Item P0214","Beverages",203.32,"SUP14",32
+"P0215","Item P0215","Household",2328.15,"SUP02",34
+"P0216","Item P0216","Stationery",1397.99,"SUP15",6
+"P0217","Item P0217","Electronics",320.48,"SUP14",7
+"P0218","Item P0218","Personal Care",371.37,"SUP06",35
+"P0219","Item P0219","Beverages",383.06,"SUP08",32
+"P0220","Item P0220","Grocery",880.46,"SUP09",19
+"P0221","Item P0221","Grocery",194.92,"SUP15",23
+"P0222","Item P0222","Grocery",1579.55,"SUP08",15
+"P0223","Item P0223","Grocery",308.55,"SUP08",29
+"P0224","Item P0224","Electronics",1863.26,"SUP13",20
+"P0225","Item P0225","Beverages",922.54,"SUP08",33
+"P0226","Item P0226","Personal Care",2172.7,"SUP02",30
+"P0227","Item P0227","Beverages",1763.25,"SUP03",5
+"P0228","Item P0228","Personal Care",345.86,"SUP08",24
+"P0229","Item P0229","Beverages",611.59,"SUP08",24
+"P0230","Item P0230","Electronics",476.49,"SUP11",13
+"P0231","Item P0231","Stationery",1064.42,"SUP14",35
+"P0232","Item P0232","Beverages",524.42,"SUP03",9
+"P0233","Item P0233","Grocery",985.25,"SUP03",10
+"P0234","Item P0234","Stationery",1251.44,"SUP07",35
+"P0235","Item P0235","Household",2200.38,"SUP11",25
+"P0236","Item P0236","Beverages",1809.96,"SUP09",22
+"P0237","Item P0237","Beverages",2472.6,"SUP13",6
+"P0238","Item P0238","Household",197.88,"SUP04",36
+"P0239","Item P0239","Grocery",373.57,"SUP10",26
+"P0240","Item P0240","Grocery",2233.21,"SUP13",21
+"P0241","Item P0241","Beverages",2429.79,"SUP11",17
+"P0242","Item P0242","Personal Care",1360.69,"SUP10",8
+"P0243","Item P0243","Grocery",2459.05,"SUP01",28
+"P0244","Item P0244","Personal Care",2052.1,"SUP07",21
+"P0245","Item P0245","Personal Care",1486.97,"SUP11",17
+"P0246","Item P0246","Stationery",1312.89,"SUP06",36
+"P0247","Item P0247","Grocery",2041.51,"SUP02",22
+"P0248","Item P0248","Household",805.81,"SUP06",28
+"P0249","Item P0249","Grocery",121.77,"SUP08",39
+"P0250","Item P0250","Grocery",208.35,"SUP07",40
+"P0251","Item P0251","Grocery",1707.42,"SUP14",40
+"P0252","Item P0252","Beverages",932.94,"SUP11",36
+"P0253","Item P0253","Beverages",747.06,"SUP09",14
+"P0254","Item P0254","Personal Care",1763.21,"SUP08",11
+"P0255","Item P0255","Household",1097.09,"SUP01",15
+"P0256","Item P0256","Household",441.12,"SUP05",8
+"P0257","Item P0257","Beverages",1779.77,"SUP12",22
+"P0258","Item P0258","Stationery",2266.91,"SUP13",29
+"P0259","Item P0259","Personal Care",2126.2,"SUP12",8
+"P0260","Item P0260","Household",1622.93,"SUP01",9
+"P0261","Item P0261","Household",1214.33,"SUP09",30
+"P0262","Item P0262","Beverages",1482.66,"SUP04",17
+"P0263","Item P0263","Grocery",2489.68,"SUP09",40
+"P0264","Item P0264","Beverages",654.24,"SUP06",7
+"P0265","Item P0265","Grocery",1810.74,"SUP13",9
+"P0266","Item P0266","Electronics",528.84,"SUP14",34
+"P0267","Item P0267","Grocery",1061.13,"SUP02",23
+"P0268","Item P0268","Stationery",1493.37,"SUP05",23
+"P0269","Item P0269","Electronics",1683.08,"SUP14",36
+"P0270","Item P0270","Grocery",1876.85,"SUP04",6
+"P0271","Item P0271","Beverages",1160.97,"SUP12",16
+"P0272","Item P0272","Electronics",1203.51,"SUP10",20
+"P0273","Item P0273","Beverages",360.03,"SUP15",35
+"P0274","Item P0274","Stationery",584.19,"SUP03",10
+"P0275","Item P0275","Electronics",1737.66,"SUP11",20
+"P0276","Item P0276","Grocery",1480.94,"SUP04",34
+"P0277","Item P0277","Stationery",2075.3,"SUP15",24
+"P0278","Item P0278","Stationery",1771.28,"SUP03",36
+"P0279","Item P0279","Personal Care",1629.69,"SUP07",26
+"P0280","Item P0280","Household",88.86,"SUP07",23
+"P0281","Item P0281","Beverages",1619.34,"SUP02",12
+"P0282","Item P0282","Stationery",1909.34,"SUP12",27
+"P0283","Item P0283","Electronics",1414.91,"SUP10",7
+"P0284","Item P0284","Electronics",1633.55,"SUP12",7
+"P0285","Item P0285","Stationery",2008.38,"SUP10",18
+"P0286","Item P0286","Personal Care",1344.28,"SUP10",10
+"P0287","Item P0287","Beverages",267.2,"SUP01",13
+"P0288","Item P0288","Electronics",195.96,"SUP13",31
+"P0289","Item P0289","Personal Care",2194.03,"SUP11",38
+"P0290","Item P0290","Stationery",1921.96,"SUP04",34
+"P0291","Item P0291","Personal Care",470.48,"SUP13",27
+"P0292","Item P0292","Stationery",2211.23,"SUP10",39
+"P0293","Item P0293","Grocery",1585.34,"SUP12",15
+"P0294","Item P0294","Personal Care",2177.86,"SUP09",34
+"P0295","Item P0295","Personal Care",1957.08,"SUP14",7
+"P0296","Item P0296","Stationery",1620.95,"SUP01",26
+"P0297","Item P0297","Household",1492.44,"SUP01",22
+"P0298","Item P0298","Grocery",1276.77,"SUP07",36
+"P0299","Item P0299","Beverages",167.3,"SUP01",10
+"P0300","Item P0300","Grocery",1096.62,"SUP11",26
